@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 font-sans;
+}
+
+/* Custom styles for high-tech dashboard */
+.dashboard-border {
+  @apply border border-cyan-500/30 rounded-lg;
+}
+
+.glow-cyan {
+  @apply shadow-lg shadow-cyan-500/50;
+}
+
+.glow-blue {
+  @apply shadow-lg shadow-blue-500/50;
+}
+
+.pulse-glow {
+  animation: pulse-glow 2s infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    text-shadow: 0 0 5px rgba(34, 211, 238, 0.5);
+  }
+  50% {
+    text-shadow: 0 0 20px rgba(34, 211, 238, 0.8);
+  }
+}
+
+.neon-text {
+  @apply text-cyan-300 font-bold;
+}
